@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bitirme Proje Posteri</title>
+    <style>
+        /* A0 / 70x100cm Print Setup */
+        @page {
+            size: 70cm 100cm;
+            margin: 0;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #333;
+        }
+        .poster-container {
+            width: 70cm;
+            height: 100cm;
+            padding: 2cm;
+            box-sizing: border-box;
+            background: white;
+            position: relative;
+        }
+        
+        /* Header Section */
+        .header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-bottom: 1.5cm;
+            position: relative;
+        }
+        .logo-placeholder {
+            width: 8cm;
+            height: 8cm;
+            border-radius: 50%;
+            border: 4px solid #1e4a7b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: #1e4a7b;
+            font-size: 20pt;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        .header-text h2 {
+            margin: 0;
+            font-size: 32pt;
+            font-weight: bold;
+            color: #333;
+        }
+        .header-text h3 {
+            margin: 5px 0 20px 0;
+            font-size: 28pt;
+            color: #333;
+        }
+        .header-text h1 {
+            margin: 0;
+            font-size: 65pt;
+            font-weight: bold;
+            color: #2c5e8c;
+            text-transform: uppercase;
+        }
+
+        /* Authors Bar */
+        .authors-bar {
+            background-color: #1e4a7b;
+            color: white;
+            padding: 0.8cm 1cm;
+            font-size: 25pt;
+            font-weight: bold;
+            display: flex;
+            margin-bottom: 1.5cm;
+        }
+        .authors-title {
+            width: 12cm;
+        }
+        .authors-names {
+            flex: 1;
+            font-weight: normal;
+        }
+
+        /* Section Titles (Pill style from template) */
+        .section-title-wrapper {
+            display: flex;
+            align-items: center;
+            margin-bottom: 0.8cm;
+        }
+        .section-circle {
+            width: 2.5cm;
+            height: 2.5cm;
+            border-radius: 50%;
+            border: 5px solid #2c5e8c;
+            background: white;
+            z-index: 2;
+        }
+        .section-pill {
+            background-color: #2c5e8c;
+            color: white;
+            font-size: 38pt;
+            font-weight: bold;
+            padding: 0.3cm 2cm 0.3cm 1.5cm;
+            border-radius: 0 50px 50px 0;
+            margin-left: -1.25cm;
+            z-index: 1;
+            flex-grow: 1;
+            text-align: center;
+        }
+
+        /* Typography limits based on rules */
+        /* Text content: 18-26 punto. Let's use 22pt */
+        p, li {
+            font-size: 22pt;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        /* Layout Grid */
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2cm;
+        }
+        .full-width {
+            grid-column: span 2;
+            margin-top: 1cm;
+        }
+        
+        /* Flowchart styling */
+        .flowchart {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 1cm 0;
+        }
+        .flow-step {
+            background: linear-gradient(135deg, #e0f7fa, #80deea);
+            border-radius: 50px;
+            padding: 1cm;
+            text-align: center;
+            font-size: 20pt;
+            font-weight: bold;
+            color: #1e4a7b;
+            flex: 1;
+            margin: 0 0.5cm;
+            border: 2px solid #2c5e8c;
+        }
+        .flow-arrow {
+            font-size: 40pt;
+            color: #2c5e8c;
+        }
+
+        /* Dummy charts */
+        .chart-box {
+            background: #f4f6f8;
+            border: 2px dashed #999;
+            height: 8cm;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20pt;
+            color: #666;
+            margin-bottom: 0.5cm;
+        }
+        .caption {
+            font-size: 18pt;
+            font-weight: bold;
+            margin-bottom: 1cm;
+            color: #444;
+        }
+
+        /* Bottom Row */
+        .bottom-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2cm;
+            margin-top: 1cm;
+        }
+        .ref-box {
+            border: 2px solid #2c5e8c;
+            padding: 1cm;
+            border-radius: 10px;
+        }
+        .ref-box h4 {
+            font-size: 30pt;
+            margin-top: 0;
+            color: #2c5e8c;
+        }
+        .ref-text {
+            font-size: 18pt; /* Rule 9: Kaynakça max 18 punto */
+        }
+    </style>
+</head>
+<body>
+
+<div class="poster-container">
+    
+    <!-- HEADER -->
+    <div class="header">
+        <div class="logo-placeholder">ÜNİVERSİTE<br>LOGOSU</div>
+        <div class="header-text">
+            <h2>SAMSUN ÜNİVERSİTESİ</h2>
+            <h3>MÜHENDİSLİK VE DOĞA BİLİMLERİ FAKÜLTESİ<br>BİTİRME PROJE SERGİSİ POSTER TASARIMI</h3>
+            <h1>Ağ Trafik Analizi ve<br>Saldırı Rekonstrüksiyonu</h1>
+        </div>
+    </div>
+
+    <!-- YAZARLAR -->
+    <div class="authors-bar">
+        <div class="authors-title">Yazarlar</div>
+        <div class="authors-names">
+            <b>Danışman:</b> Dr. Öğr. Üyesi [Danışman Adı Soyadı] &nbsp;&nbsp;|&nbsp;&nbsp;
+            <b>Öğrenciler:</b> [Öğrenci 1 Adı Soyadı], [Öğrenci 2 Adı Soyadı]
+        </div>
+    </div>
+
+    <div class="grid-container">
+        
+        <!-- LEFT COLUMN -->
+        <div class="left-col">
+            <!-- ÖZET -->
+            <div class="section-title-wrapper">
+                <div class="section-circle"></div>
+                <div class="section-pill" style="margin-right: 2cm;">Özet</div>
+            </div>
+            <p>Bu projede, ağ trafiğini analiz ederek siber saldırıları tespit eden ve saldırgan davranışlarını zaman çizelgesi olarak yeniden yapılandıran yapay zeka destekli bir platform geliştirilmiştir. CIC-IDS2024 veri seti kullanılarak DDoS, BruteForce ve PortScan saldırıları yüksek doğrulukla tespit edilmiştir. Projenin ana katkısı, anlık tespitlerin ötesine geçerek saldırı aşamalarını (Kill Chain) kronolojik olarak görselleştirmektir.</p>
+
+
+            <br>
+            <!-- GİRİŞ -->
+            <div class="section-title-wrapper">
+                <div class="section-circle"></div>
+                <div class="section-pill" style="margin-right: 2cm;">Giriş</div>
+            </div>
+            <p>Geleneksel sistemler (IDS) sadece anlık ve bağımsız alarmlar üretmekte, saldırının tüm aşamalarını (Kill Chain) birleştirememektedir.</p>
+            <p>Bu proje sadece saldırı tespiti değil, saldırgan davranışının zaman içerisindeki rekonstrüksiyonunu hedeflemektedir. Bu amaçla yapay zeka destekli modern bir SOC (Güvenlik Operasyon Merkezi) tasarlanmıştır.</p>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="right-col">
+            <!-- MATERYAL VE YÖNTEM -->
+            <div class="section-title-wrapper">
+                <div class="section-circle"></div>
+                <div class="section-pill">Materyal ve Yöntem</div>
+            </div>
+            <p>Sistem mimarisi altı temel aşamadan oluşmaktadır:</p>
+            <p style="font-size: 20pt; line-height: 1.4;">
+               <b>1. Veri Toplama (Ingestion):</b> Ham PCAP, Zeek logları ve CSV verilerinin aktarımı.<br>
+               <b>2. Ön İşleme (Preprocessing):</b> Pandas ile veri temizliği ve NaN/Sonsuz değerlerin yönetimi.<br>
+               <b>3. Makine Öğrenmesi (ML Engine):</b> Topluluk (Ensemble) modelleri ile trafik sınıflandırması.<br>
+               <b>4. Rekonstrüksiyon Motoru:</b> Zaman damgası ve IP adresi eşleştirmesi ile saldırı hikayesinin (timeline) yeniden yapılandırılması.<br>
+               <b>5. Yapay Zeka (AI Layer):</b> Llama 3 ve NLP kullanılarak karmaşık olayların analiz edilmesi.<br>
+               <b>6. SOC Arayüzü:</b> Streamlit (Web) ve React Native (Mobil) kontrol panelleri.
+            </p>
+            
+            <div style="text-align: center; margin: 1cm 0;">
+                <!-- Kullanıcı fotoğrafı buraya eklenecek -->
+                <img src="architecture.png" alt="Sistem Mimarisi" style="width: 100%; border-radius: 10px; border: 2px solid #2c5e8c;">
+            </div>
+            <div class="caption">Şekil 1. Ağ trafik analizi, makine öğrenmesi tespiti ve rekonstrüksiyon mimarisi işlem adımları.</div>
+        </div>
+        
+    </div> <!-- End Top Grid -->
+
+    <!-- FULL WIDTH: BULGULAR VE TARTIŞMA -->
+    <div class="full-width">
+        <div class="section-title-wrapper">
+            <div class="section-circle"></div>
+            <div class="section-pill">Bulgular ve Tartışma</div>
+        </div>
+        
+        <div style="display: flex; gap: 2cm;">
+            <div style="flex: 1;">
+                <p>Eğitilen modeller (Random Forest, XGBoost) %99 üzerinde doğruluk sağlamıştır. "Timeline Algoritması", saldırı aşamalarını başarıyla birleştirerek saldırgan profillerini otomatik oluşturmuştur.</p>
+                <p>Geliştirilen SOC arayüzünde, ağ trafiğindeki anormallikler canlı grafiklerle görselleştirilmiş; entegre edilen Yapay Zeka Asistanı ise karmaşık ağ olaylarını analiz ederek analistler için anında güvenlik raporları üretmiştir.</p>
+            </div>
+            <div style="flex: 1;">
+                <div class="chart-box" style="background-color: #0b0f19; color: #58a6ff; border-radius:10px; border:none; display:flex; flex-direction:column;">
+                    <div style="font-family: monospace; font-size: 16pt; text-align:left; padding: 1cm; width:100%;">
+                        >_ IDS Terminal<br>
+                        > Analyzing flow batch [1,024 packets]<br>
+                        > STATUS: Normal traffic baseline confirmed.<br>
+                        <span style="color:#f85149">> THREAT DETECTED: BruteForce signature match</span><br>
+                        <span style="color:#f85149">> CRITICAL: Volumetric saturation attack (DDoS)</span><br>
+                        > Alert dispatched successfully.
+                    </div>
+                </div>
+                <div class="caption">Şekil 2. Geliştirilen platformdaki canlı analiz ve tehdit tespit (IDS Terminal) simülasyonu.</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOTTOM ROW -->
+    <div class="bottom-grid">
+        <div class="left-bottom">
+            <div class="section-title-wrapper">
+                <div class="section-circle"></div>
+                <div class="section-pill" style="margin-right: 2cm;">Sonuç ve Öneriler</div>
+            </div>
+            <p>Saldırıların gelişimini senaryolaştıran kapsamlı bir Siber Tehdit İstihbaratı platformu başarıyla geliştirilmiştir. Yapay Zeka entegrasyonu, SOC analistlerinin olaylara müdahale süresini ciddi oranda kısaltma potansiyeline sahiptir.</p>
+            <p>Gelecek çalışmalarda sistemin canlı ağ arayüzlerine bağlanarak sıfırıncı gün (zero-day) saldırılarında test edilmesi hedeflenmektedir.</p>
+        </div>
+
+        <div class="right-bottom">
+            <div class="ref-box">
+                <h4>Teşekkür</h4>
+                <p style="margin-top:0;">Bu projenin yürütülmesi sırasında değerli geri bildirimleri ve yönlendirmeleri ile katkı sağlayan danışman hocamıza ve bölümümüze teşekkür ederiz.</p>
+                
+                <h4>Kaynakça</h4>
+                <ol class="ref-text">
+                    <li>Canadian Institute for Cybersecurity (CIC). (2024). <i>CIC-IDS2024: Intrusion Detection Evaluation Dataset</i>. University of New Brunswick.</li>
+                    <li>The MITRE Corporation. (2024). <i>MITRE ATT&CK Framework</i>. Framework for adversary tactics and techniques.</li>
+                    <li>Sikorski, M., & Honig, A. (2012). <i>Practical Malware Analysis: The Hands-On Guide to Dissecting Malicious Software</i>. No Starch Press.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

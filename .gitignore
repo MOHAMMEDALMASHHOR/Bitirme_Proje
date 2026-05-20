@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.env
+venv/
+.venv/
+env/
+ENV/
+
+# Node / React Native (Mobile App)
+mobile_app/node_modules/
+mobile_app/.expo/
+mobile_app/npm-debug.log*
+mobile_app/yarn-debug.log*
+mobile_app/yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# Logs
+*.log

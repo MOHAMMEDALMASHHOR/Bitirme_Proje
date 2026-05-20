@@ -1,0 +1,28 @@
+PROJE ADI: Ağ Trafik Analizi ve Saldırı Rekonstrüksiyonu (Ağ Trafiğini İnceleme ve Saldırı Hikayesini Yeniden Kurma)
+
+--- BÖLÜM 1: İNTERNET VE TRAFİK POLİSLERİ ---
+İnterneti devasa ve çok kalabalık bir otoyol gibi düşünün. Bu otoyolda her gün milyarlarca araba (yani veri paketi) seyahat ediyor. Biz bilgisayarlarımızda oyun oynarken veya video izlerken, bu arabalar otoyoldan evimize bilgi taşıyor.
+
+Ancak bazen kötü niyetli kişiler (hackerlar), bu otoyola tehlikeli arabalar göndererek evlerimize (sunuculara ve bilgisayarlara) zarar vermek istiyorlar. Geleneksel güvenlik sistemleri, otoyolda duran normal trafik polisleri gibidir. Kötü bir araba gördüklerinde sadece "Hey, burada kötü bir araba var!" diye bağırırlar (buna IDS diyoruz). Ama bu kötü adamın nereden geldiğini, daha önce hangi sokaklarda gezdiğini veya asıl planının ne olduğunu bilmezler.
+
+--- BÖLÜM 2: BİZİM PROJEMİZ NE YAPIYOR? (DEDEKTİFLİK) ---
+Bizim projemiz sadece sıradan bir trafik polisi değil, süper zeki bir dedektif gibi çalışıyor. Bizim sistemimiz, yoldan geçen arabaları sadece durdurmakla kalmıyor, olayları birleştirerek bütün bir "Suç Hikayesi" (Timeline / Rekonstrüksiyon) oluşturuyor.
+
+Örneğin sistemimiz şunu yapabiliyor:
+1. "Kötü adam önce saat 10:00'da etrafı gözetledi (Buna Keşif / PortScan diyoruz)."
+2. "Sonra saat 10:15'te kapının kilidini zorlayarak şifreyi kırmaya çalıştı (Buna Kaba Kuvvet / BruteForce diyoruz)."
+3. "İçeri giremeyince, saat 10:30'da kapıya binlerce sahte araba yollayarak yolu tamamen trafiğe kapattı (Buna Engelleme / DDoS diyoruz)."
+
+Böylece siber güvenlik uzmanları, sadece bir alarm görmek yerine, saldırganın ilk adımdan son adıma kadar tam olarak ne yaptığını bir film şeridi gibi görebiliyorlar. Buna "Saldırı Rekonstrüksiyonu (Yeniden Yapılandırma)" diyoruz ve projemizin asıl yıldızı bu!
+
+--- BÖLÜM 3: SİSTEMİMİZ NASIL ÇALIŞIYOR? (6 SİHİRLİ ADIM) ---
+Sistemimizi kurarken 6 temel adım izledik:
+1. Veri Toplama (Data Ingestion): Otoyoldaki güvenlik kameralarından tüm araçların listesini (veri setini) aldık.
+2. Ön İşleme (Preprocessing): Bu listeyi temizledik, eksik olan veya yanlış yazılan plakaları (bozuk verileri) düzelttik.
+3. Makine Öğrenmesi (ML Engine): Yapay zeka algoritmalarına "İyi araba nasıl olur? Kötü araba nasıl olur?" diye öğrettik. Sistem %99 başarıyla kötüleri tanımayı öğrendi.
+4. Hikaye Kurucu (Reconstruction Engine): Tüm kötü arabaları zaman sırasına ve plakalarına (IP adresi) göre gruplayarak o bahsettiğimiz "film şeridini" oluşturduk.
+5. Konuşan Yapay Zeka (AI Layer): Llama 3 adında çok zeki bir robot asistan ekledik. Bu robot, karmaşık bilgisayar verilerini okuyup bize günlük dilde "Şu an şöyle bir saldırı oluyor, şunu yapmalısın" diye raporlar yazıyor.
+6. Kontrol Paneli (SOC UI): Tüm bu sistemi yönetmek için polislerin kullanacağı havalı bir Web Ekranı (Dashboard) ve ceplerine anında bildirim gelsin diye bir Mobil Uygulama (React Native) yaptık.
+
+--- BÖLÜM 4: NEDEN BU KADAR ÖNEMLİ? ---
+Gelecekte siber saldırılar çok daha karmaşık olacak. Güvenlik uzmanlarının milyonlarca alarm arasında boğulmaması gerekiyor. Bizim projemiz, uzmanlara zaman kazandıran, onların yerine düşünen ve onlara tam olarak neyle karşı karşıya olduklarını hikaye gibi anlatan modern bir yardımcıdır. Bu proje sadece bir tespit aracı değil, tam donanımlı bir Siber Tehdit İstihbaratı merkezidir!
