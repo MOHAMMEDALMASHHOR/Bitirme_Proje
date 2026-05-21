@@ -1,6 +1,7 @@
-<img width="820" height="81" alt="image" src="https://github.com/user-attachments/assets/91741609-5971-4769-9060-1a7dd71ee20b" /># AI-Enhanced Cyber Threat Intelligence & SOC Dashboard 🛡️🧠
+# AI-Enhanced Cyber Threat Intelligence & SOC Dashboard 🛡️🧠
 
 <p align="center">
+  <img alt="Project Header" src="https://github.com/user-attachments/assets/91741609-5971-4769-9060-1a7dd71ee20b" style="max-width: 100%; margin-bottom: 15px;" /><br>
   <em>An advanced, AI-driven Security Operation Center (SOC) ecosystem designed for real-time network traffic analysis, attack reconstruction, and threat intelligence.</em>
 </p>
 
@@ -63,21 +64,28 @@ npx expo start
 
 ## 🖼️ Screenshots
 
-<img width="1068" height="518" alt="image" src="https://github.com/user-attachments/assets/191aa9a2-c10a-4e7c-b697-8b8d21a21874" />
-System’s Dashboard 
-<img width="966" height="546" alt="image" src="https://github.com/user-attachments/assets/3dc2c2fb-555b-42f7-9be0-c4abbf79c05b" />
-Saldırganın kronolojik davranışını rekonstrüksiyonu
+<div align="center">
 
-<img width="284" height="602" alt="image" src="https://github.com/user-attachments/assets/8e4cd050-5cdf-46a2-8fcf-61865c020980" />
-<img width="334" height="334" alt="image" src="https://github.com/user-attachments/assets/a12e4d2e-9f06-4310-866b-a857609c9778" />
-Demo Mobil App
+### 💻 System's Dashboard
+<img alt="System Dashboard" src="https://github.com/user-attachments/assets/191aa9a2-c10a-4e7c-b697-8b8d21a21874" style="max-width: 100%; border-radius: 8px; margin-bottom: 20px;" />
 
+### 🕵️ Attacker Behavior Reconstruction (Timeline)
+<img alt="Timeline Reconstruction" src="https://github.com/user-attachments/assets/3dc2c2fb-555b-42f7-9be0-c4abbf79c05b" style="max-width: 100%; border-radius: 8px; margin-bottom: 20px;" />
 
+### 📱 Demo Mobile App
+<table>
+  <tr>
+    <td align="center">
+      <img alt="Mobile App UI" src="https://github.com/user-attachments/assets/8e4cd050-5cdf-46a2-8fcf-61865c020980" width="280" style="border-radius: 10px;" />
+    </td>
+    <td align="center">
+      <img alt="QR Code" src="https://github.com/user-attachments/assets/a12e4d2e-9f06-4310-866b-a857609c9778" width="280" style="border-radius: 10px;" />
+      <br><em>Scan to download the APK</em>
+    </td>
+  </tr>
+</table>
 
-
-
-
-
+</div>
 
 ## 🎓 Academic Context
 This project was developed as a University Graduation Project (Bitirme Projesi). It demonstrates the transition from traditional classification metrics to modern, actionable Cyber Threat Intelligence (CTI).
