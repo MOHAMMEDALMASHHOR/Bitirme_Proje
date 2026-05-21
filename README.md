@@ -1,4 +1,4 @@
-# AI-Enhanced Cyber Threat Intelligence & SOC Dashboard 🛡️🧠
+<img width="820" height="81" alt="image" src="https://github.com/user-attachments/assets/91741609-5971-4769-9060-1a7dd71ee20b" /># AI-Enhanced Cyber Threat Intelligence & SOC Dashboard 🛡️🧠
 
 <p align="center">
   <em>An advanced, AI-driven Security Operation Center (SOC) ecosystem designed for real-time network traffic analysis, attack reconstruction, and threat intelligence.</em>
@@ -63,7 +63,20 @@ npx expo start
 
 ## 🖼️ Screenshots
 
-*(Add screenshots of your 3D Map, Web Dashboard, and Mobile App here)*
+<img width="1068" height="518" alt="image" src="https://github.com/user-attachments/assets/191aa9a2-c10a-4e7c-b697-8b8d21a21874" />
+System’s Dashboard 
+<img width="966" height="546" alt="image" src="https://github.com/user-attachments/assets/3dc2c2fb-555b-42f7-9be0-c4abbf79c05b" />
+Saldırganın kronolojik davranışını rekonstrüksiyonu
+<img width="284" height="602" alt="image" src="https://github.com/user-attachments/assets/8e4cd050-5cdf-46a2-8fcf-61865c020980" />
+<img width="334" height="334" alt="image" src="https://github.com/user-attachments/assets/a12e4d2e-9f06-4310-866b-a857609c9778" />
+Demo Mobil App
+
+
+
+
+
+
+
 
 ## 🎓 Academic Context
 This project was developed as a University Graduation Project (Bitirme Projesi). It demonstrates the transition from traditional classification metrics to modern, actionable Cyber Threat Intelligence (CTI).
